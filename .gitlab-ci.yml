@@ -1,4 +1,4 @@
-image: ghcr.io/astral-sh/uv:python3.12-trixie
+image: ghcr.io/astral-sh/uv:python3.12-trixie@sha256:f509d16e8e049dc591f8d814147886d342c127a79194a6bb0a6f1b1c8d7dd9c9
 
 cache:
   key: ${CI_PROJECT_NAME}
